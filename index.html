@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Harsh Kaushik — Graduate Software Developer based in New Zealand. React, React Native, Firebase, Supabase."
+    />
+    <title>Harsh Kaushik | Graduate Software Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ========== NAVIGATION ========== -->
+    <header class="header" id="header">
+      <nav class="nav container">
+        <a href="#home" class="logo">Harsh <span>Kaushik</span></a>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ========== HERO ========== -->
+      <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-grid">
+          <div class="hero-content fade-in">
+            <p>Kia ora,</p>
+            <h1 class="hero-name">I'm <span class="text-gradient">Harsh Kaushik</span></h1>
+            <p class="hero-role">Graduate Software Developer</p>
+            <p class="hero-desc">
+              I build modern web and mobile applications using React, React Native,
+              Firebase and Supabase. I enjoy solving real-world problems through
+              technology and creating user-friendly digital solutions.
+            </p>
+            <p class="hero-location">
+              <i class="fa-solid fa-location-dot"></i> New Zealand
+            </p>
+
+            <div class="hero-actions">
+              <a href="files/Harsh_Kaushik_CV.pdf" class="btn btn-primary" download>
+                <i class="fa-solid fa-download"></i> Download CV
+              </a>
+              <a href="#projects" class="btn btn-secondary">
+                <i class="fa-solid fa-folder-open"></i> View Projects
+              </a>
+              <a href="#contact" class="btn btn-outline">
+                <i class="fa-solid fa-envelope"></i> Contact Me
+              </a>
+            </div>
+
+            <div class="hero-social">
+              <a href="https://github.com/Harshhhu" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="mailto:harshkaushik114@gmail.com" aria-label="Email">
+                <i class="fa-solid fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== ABOUT ========== -->
+      <section id="about" class="section">
+        <div class="container">
+          <div class="section-header fade-in">
+            <span class="section-tag">Get to know me</span>
+            <h2 class="section-title">About Me</h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="glass-card fade-in">
+              <p>
+                I recently completed my Bachelor of Applied Information Technology
+                at Toi Ohomai Institute of Technology in New Zealand.
+              </p>
+              <p>
+                I have experience in software development, IT support, troubleshooting,
+                and customer service. Throughout my studies, I developed practical
+                applications using React, React Native, Firebase, Supabase and modern
+                development tools.
+              </p>
+              <p>
+                Before focusing on software development, I worked as an IT Technician
+                where I supported users, solved technical issues, performed system
+                maintenance and improved my communication skills.
+              </p>
+              <p>
+                I enjoy learning new technologies, building useful applications and
+                continuously improving as a developer.
+              </p>
+            </div>
+
+            <!-- Work Rights Card -->
+            <div class="glass-card work-rights fade-in">
+              <div class="work-rights-header">
+                <i class="fa-solid fa-id-card"></i>
+                <h3>Work Rights</h3>
+              </div>
+              <ul class="check-list">
+                <li><i class="fa-solid fa-check"></i> 3-Year Post Study Work Visa in New Zealand</li>
+                <li><i class="fa-solid fa-check"></i> Full New Zealand Class 1 Driver Licence</li>
+                <li><i class="fa-solid fa-check"></i> Available for Graduate IT Opportunities</li>
+              </ul>
+              <p class="work-rights-location">
+                <i class="fa-solid fa-location-dot"></i> New Zealand
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== SKILLS ========== -->
+      <section id="skills" class="section section-alt">
+        <div class="container">
+          <div class="section-header fade-in">
+            <span class="section-tag">What I work with</span>
+            <h2 class="section-title">Skills</h2>
+          </div>
+
+          <div class="skills-grid">
+            <article class="skill-card glass-card fade-in">
+              <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+              <h3>Frontend Development</h3>
+              <ul>
+                <li>React</li>
+                <li>JavaScript</li>
+                <li>HTML</li>
+                <li>CSS</li>
+              </ul>
+            </article>
+
+            <article class="skill-card glass-card fade-in">
+              <div class="skill-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+              <h3>Mobile Development</h3>
+              <ul>
+                <li>React Native</li>
+                <li>Expo</li>
+              </ul>
+            </article>
+
+            <article class="skill-card glass-card fade-in">
+              <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+              <h3>Backend &amp; Database</h3>
+              <ul>
+                <li>Firebase</li>
+                <li>Supabase</li>
+              </ul>
+            </article>
+
+            <article class="skill-card glass-card fade-in">
+              <div class="skill-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+              <h3>Tools</h3>
+              <ul>
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>VS Code</li>
+                <li>Figma</li>
+              </ul>
+            </article>
+
+            <article class="skill-card glass-card fade-in">
+              <div class="skill-icon"><i class="fa-solid fa-users"></i></div>
+              <h3>Other Skills</h3>
+              <ul>
+                <li>Problem Solving</li>
+                <li>Customer Support</li>
+                <li>Teamwork</li>
+                <li>Communication</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== PROJECTS ========== -->
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-header fade-in">
+            <span class="section-tag">My work</span>
+            <h2 class="section-title">Projects</h2>
+          </div>
+
+          <div class="projects-grid">
+            <!-- QuickTradie -->
+            <article class="project-card glass-card fade-in">
+              <div class="project-image-wrap">
+                <img
+                  src="images/quicktradie.png"
+                  alt="QuickTradie mobile app"
+                  class="project-img"
+                  onerror="this.src='images/quicktradie.svg'"
+                />
+                <div class="project-overlay">
+                  <a
+                    href="https://quicktradie.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link"
+                  >
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                  </a>
+                </div>
+              </div>
+              <div class="project-body">
+                <h3>QuickTradie</h3>
+                <p>
+                  QuickTradie is a cross-platform mobile application designed to connect
+                  customers with local tradies across New Zealand.
+                </p>
+                <div class="project-details">
+                  <h4>Features</h4>
+                  <ul>
+                    <li>User registration</li>
+                    <li>User profiles</li>
+                    <li>Service listings</li>
+                    <li>Booking requests</li>
+                    <li>Ratings and reviews</li>
+                  </ul>
+                  <h4>Technology</h4>
+                  <div class="tech-tags">
+                    <span>React Native</span>
+                    <span>Expo</span>
+                    <span>Firebase</span>
+                    <span>JavaScript</span>
+                    <span>Figma</span>
+                    <span>Git</span>
+                  </div>
+                  <h4>Learning</h4>
+                  <p class="project-learning">
+                    Building QuickTradie improved my understanding of mobile application
+                    development, authentication, database integration and designing
+                    solutions for real users.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <!-- HoliPlan -->
+            <article class="project-card glass-card fade-in">
+              <div class="project-image-wrap">
+                <img
+                  src="images/holiplan.png"
+                  alt="HoliPlan travel booking platform"
+                  class="project-img"
+                  onerror="this.src='images/holiplan.svg'"
+                />
+                <div class="project-overlay">
+                  <a
+                    href="https://holiplan.netlify.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link"
+                  >
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                  </a>
+                </div>
+              </div>
+              <div class="project-body">
+                <h3>HoliPlan — Travel Booking Platform</h3>
+                <p>
+                  HoliPlan is a responsive travel booking platform that allows users to
+                  explore holiday destinations and manage bookings through an
+                  easy-to-use interface.
+                </p>
+                <div class="project-details">
+                  <h4>Features</h4>
+                  <ul>
+                    <li>Destination browsing</li>
+                    <li>Booking functionality</li>
+                    <li>Responsive design</li>
+                    <li>User-friendly interface</li>
+                  </ul>
+                  <h4>Technology</h4>
+                  <div class="tech-tags">
+                    <span>React</span>
+                    <span>Supabase</span>
+                    <span>JavaScript</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>Figma</span>
+                    <span>Git</span>
+                  </div>
+                  <h4>Learning</h4>
+                  <p class="project-learning">
+                    This project strengthened my skills in frontend development, UI
+                    design, database integration and application testing.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== EXPERIENCE ========== -->
+      <section id="experience" class="section section-alt">
+        <div class="container">
+          <div class="section-header fade-in">
+            <span class="section-tag">Professional background</span>
+            <h2 class="section-title">Experience</h2>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item glass-card fade-in">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">May 2021 — February 2022</span>
+                <h3>IT Technician</h3>
+                <p class="timeline-company">Winning Edge Learning Pvt Ltd</p>
+                <h4>Responsibilities</h4>
+                <ul>
+                  <li>Provided technical support to users.</li>
+                  <li>Troubleshot hardware and software issues.</li>
+                  <li>Assisted with software installation and system maintenance.</li>
+                  <li>Supported account management and user queries.</li>
+                  <li>Maintained support records and documentation.</li>
+                </ul>
+                <h4>Customer service skills</h4>
+                <div class="tech-tags">
+                  <span>Communication</span>
+                  <span>Problem solving</span>
+                  <span>Understanding user needs</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== EDUCATION ========== -->
+      <section id="education" class="section">
+        <div class="container">
+          <div class="section-header fade-in">
+            <span class="section-tag">Academic background</span>
+            <h2 class="section-title">Education</h2>
+          </div>
+
+          <div class="education-grid">
+            <article class="edu-card glass-card fade-in">
+              <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+              <h3>Bachelor of Applied Information Technology</h3>
+              <p class="edu-institution">Toi Ohomai Institute of Technology</p>
+              <p class="edu-location">New Zealand</p>
+              <span class="edu-date">Completed June 2026</span>
+            </article>
+
+            <article class="edu-card glass-card fade-in">
+              <div class="edu-icon"><i class="fa-solid fa-book"></i></div>
+              <h3>Introduction to Information Technology</h3>
+              <p class="edu-institution">University of Canberra</p>
+              <p class="edu-location">Australia</p>
+              <span class="edu-date">October 2022</span>
+            </article>
+
+            <article class="edu-card glass-card fade-in">
+              <div class="edu-icon"><i class="fa-solid fa-laptop-code"></i></div>
+              <h3>Diploma in Computer Science and Engineering</h3>
+              <p class="edu-institution">Seth Jai Parkash Polytechnic</p>
+              <p class="edu-location">India</p>
+              <span class="edu-date">October 2020</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== MY JOURNEY ========== -->
+      <section id="journey" class="section section-alt">
+        <div class="container">
+          <div class="section-header fade-in">
+            <span class="section-tag">How I got here</span>
+            <h2 class="section-title">My Journey</h2>
+          </div>
+
+          <div class="journey-timeline">
+            <div class="journey-step fade-in">
+              <div class="journey-year">2020</div>
+              <div class="journey-card glass-card">
+                <p>Diploma in Computer Science</p>
+              </div>
+            </div>
+            <div class="journey-arrow fade-in"><i class="fa-solid fa-arrow-down"></i></div>
+
+            <div class="journey-step fade-in">
+              <div class="journey-year">2021</div>
+              <div class="journey-card glass-card">
+                <p>Started IT Technician role</p>
+              </div>
+            </div>
+            <div class="journey-arrow fade-in"><i class="fa-solid fa-arrow-down"></i></div>
+
+            <div class="journey-step fade-in">
+              <div class="journey-year">2022</div>
+              <div class="journey-card glass-card">
+                <p>Moved towards software development studies</p>
+              </div>
+            </div>
+            <div class="journey-arrow fade-in"><i class="fa-solid fa-arrow-down"></i></div>
+
+            <div class="journey-step fade-in">
+              <div class="journey-year">2026</div>
+              <div class="journey-card glass-card">
+                <p>Completed Bachelor of Applied Information Technology</p>
+              </div>
+            </div>
+            <div class="journey-arrow fade-in"><i class="fa-solid fa-arrow-down"></i></div>
+
+            <div class="journey-step fade-in">
+              <div class="journey-year">Present</div>
+              <div class="journey-card glass-card journey-present">
+                <p>Looking for Graduate Software Developer opportunities in New Zealand</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== CONTACT ========== -->
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="section-header fade-in">
+            <span class="section-tag">Reach out</span>
+            <h2 class="section-title">Let's Connect</h2>
+          </div>
+
+          <div class="contact-wrapper fade-in">
+            <p class="contact-intro">
+              I am currently looking for graduate software development and IT
+              opportunities where I can contribute, learn and grow.
+            </p>
+
+            <div class="contact-grid">
+              <a href="mailto:harshkaushik114@gmail.com" class="contact-card glass-card">
+                <i class="fa-solid fa-envelope"></i>
+                <span class="contact-label">Email</span>
+                <span class="contact-value">harshkaushik114@gmail.com</span>
+              </a>
+
+              <a href="https://github.com/Harshhhu" target="_blank" rel="noopener noreferrer" class="contact-card glass-card">
+                <i class="fa-brands fa-github"></i>
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">@Harshhhu</span>
+              </a>
+
+              <div class="contact-card glass-card">
+                <i class="fa-solid fa-location-dot"></i>
+                <span class="contact-label">Location</span>
+                <span class="contact-value">New Zealand</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>&copy; 2026 Harsh Kaushik</p>
+        <p>Built with HTML, CSS and JavaScript.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

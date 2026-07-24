@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#1E293B"/>
+  <circle cx="200" cy="160" r="70" fill="#2563EB" opacity="0.3"/>
+  <circle cx="200" cy="150" r="55" fill="#38BDF8" opacity="0.5"/>
+  <ellipse cx="200" cy="320" rx="100" ry="80" fill="#2563EB" opacity="0.25"/>
+  <text x="200" y="380" text-anchor="middle" fill="#94A3B8" font-family="Inter,sans-serif" font-size="14">Add profile.jpg</text>
+</svg>

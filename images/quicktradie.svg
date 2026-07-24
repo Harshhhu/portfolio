@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#0F172A"/>
+  <rect x="40" y="40" width="720" height="420" rx="16" fill="#1E293B" stroke="#2563EB" stroke-width="2"/>
+  <text x="400" y="200" text-anchor="middle" fill="#38BDF8" font-family="Poppins,sans-serif" font-size="48" font-weight="700">QuickTradie</text>
+  <text x="400" y="260" text-anchor="middle" fill="#94A3B8" font-family="Inter,sans-serif" font-size="18">Mobile App � React Native � Firebase</text>
+  <rect x="300" y="300" width="200" height="44" rx="8" fill="#2563EB"/>
+  <text x="400" y="328" text-anchor="middle" fill="#F8FAFC" font-family="Inter,sans-serif" font-size="14">Add quicktradie.png</text>
+</svg>
